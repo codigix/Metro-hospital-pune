@@ -1,39 +1,34 @@
 export type Doctor = {
   name: string;
-  dept: string; // department slug
+  /** department label exactly as in the directory */
   deptLabel: string;
+  /** department page slug, if the department has a page */
+  dept?: string;
+  /** qualification as shown in the directory */
   qualification: string;
 };
 
-// Draft inventory from the previous directory.
-// TODO(verify): spelling, titles, qualifications, registration numbers, current affiliation, timings and consent.
+// Directory entries copied verbatim from the content PDF (Page 5 – Our Doctors).
 export const DOCTORS: Doctor[] = [
-  { name: "Dr. Madhuri Shingade", dept: "general-medicine", deptLabel: "Medicine", qualification: "MBBS, MD Medicine" },
-  { name: "Dr. Vishal Mantode", dept: "paediatrics", deptLabel: "Paediatrics", qualification: "MBBS, DCH" },
-  { name: "Dr. Chaitanya Dhotre", dept: "diagnostics", deptLabel: "Radiology", qualification: "MBBS, DMRD" },
-  { name: "Dr. Gautam Jugal", dept: "cardiology", deptLabel: "Cardiology", qualification: "DM Cardiology" },
-  { name: "Dr. D. Kshirsagar", dept: "orthopaedics", deptLabel: "Orthopaedics", qualification: "MBBS, MS Orthopaedics" },
-  { name: "Dr. Saurabh Gaikwad", dept: "orthopaedics", deptLabel: "Orthopaedics", qualification: "MBBS, MS Orthopaedics" },
-  { name: "Dr. Neeta Nikalje", dept: "gynaecology", deptLabel: "Gynaecology", qualification: "MBBS, MS Gynaecology" },
-  { name: "Dr. Akash Thube", dept: "gynaecology", deptLabel: "Gynaecology", qualification: "MBBS, MS Gynaecology" },
-  { name: "Dr. Upendra Kundalikar", dept: "urology", deptLabel: "Urology", qualification: "MS, MCh Urosurgery" },
-  { name: "Dr. Rahul Patil", dept: "urology", deptLabel: "Urology", qualification: "MS, MCh Urosurgery" },
-  { name: "Dr. Raman Gaikwad", dept: "infectious-diseases", deptLabel: "Infectious Diseases", qualification: "MD Medicine" },
-  { name: "Dr. Piyush Chaudhari", dept: "infectious-diseases", deptLabel: "Infectious Diseases", qualification: "MD Medicine" },
-  { name: "Dr. Kanchan Ingle", dept: "general-surgery", deptLabel: "Surgery", qualification: "MBBS, MS Surgery" },
-  { name: "Dr. Vinayak Kshirsagar", dept: "general-surgery", deptLabel: "Surgery", qualification: "MBBS, MS Surgery" },
-  { name: "Dr. Ravi Kumar Bhaskar", dept: "general-surgery", deptLabel: "Surgery", qualification: "MBBS, DNB Surgery" },
-  { name: "Dr. Sandeep Borse", dept: "neurology", deptLabel: "Neurology", qualification: "DM Neurology" },
-  { name: "Dr. Pavan Wakhare", dept: "nephrology", deptLabel: "Nephrology", qualification: "DM Nephrology" },
-  { name: "Bhagyashree Chabukawar", dept: "physiotherapy", deptLabel: "Physiotherapy", qualification: "BPT" },
+  { name: "Dr. Madhuri Shingade", deptLabel: "Medicine", dept: "general-medicine", qualification: "MBBS, MD Medicine" },
+  { name: "Dr. Vishal Mantode", deptLabel: "Paediatrics", dept: "paediatrics", qualification: "MBBS, DCH" },
+  { name: "Dr. Chaitanya Dhotre", deptLabel: "Radiology", qualification: "MBBS, DMRD" },
+  { name: "Dr. Gautam Jugal", deptLabel: "Cardiology", dept: "cardiology", qualification: "DM Cardiology" },
+  { name: "Dr. D. Kshirsagar", deptLabel: "Orthopaedics", dept: "orthopaedics", qualification: "MBBS, MS Orthopaedics" },
+  { name: "Dr. Saurabh Gaikwad", deptLabel: "Orthopaedics", dept: "orthopaedics", qualification: "MBBS, MS Orthopaedics" },
+  { name: "Dr. Neeta Nikalje", deptLabel: "Gynaecology", dept: "gynaecology", qualification: "MBBS, MS Gynaecology" },
+  { name: "Dr. Akash Thube", deptLabel: "Gynaecology", dept: "gynaecology", qualification: "MBBS, MS Gynaecology" },
+  { name: "Dr. Upendra Kundalikar", deptLabel: "Urology", dept: "urology", qualification: "MS, MCh Urosurgery" },
+  { name: "Dr. Rahul Patil", deptLabel: "Urology", dept: "urology", qualification: "MS, MCh Urosurgery" },
+  { name: "Dr. Raman Gaikwad", deptLabel: "Infectious Diseases", qualification: "MD Medicine" },
+  { name: "Dr. Piyush Chaudhari", deptLabel: "Infectious Diseases", qualification: "MD Medicine" },
+  { name: "Dr. Kanchan Ingle", deptLabel: "Surgery", dept: "general-surgery", qualification: "MBBS, MS Surgery" },
+  { name: "Dr. Vinayak Kshirsagar", deptLabel: "Surgery", dept: "general-surgery", qualification: "MBBS, MS Surgery" },
+  { name: "Dr. Ravi Kumar Bhaskar", deptLabel: "Surgery", dept: "general-surgery", qualification: "MBBS, DNB Surgery" },
+  { name: "Dr. Sandeep Borse", deptLabel: "Neurology", dept: "neurology", qualification: "DM Neurology" },
+  { name: "Dr. Pavan Wakhare", deptLabel: "Nephrology", dept: "nephrology", qualification: "DM Nephrology" },
+  { name: "Bhagyashree Chabukawar", deptLabel: "Physiotherapy", dept: "physiotherapy", qualification: "BPT" },
 ];
 
 export const initials = (name: string) =>
-  name
-    .replace(/^Dr\.?\s*/i, "")
-    .split(" ")
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((p) => p[0])
-    .join("")
-    .toUpperCase();
+  name.replace(/^Dr\.?\s*/i, "").split(" ").filter(Boolean).slice(0, 2).map((p) => p[0]).join("").toUpperCase();

@@ -44,24 +44,21 @@ export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encod
 )}`;
 
 export const NAV = [
-  { label: "About", href: "/about" },
-  { label: "Departments", href: "/services", mega: true },
+  { label: "About Us", href: "/about" },
+  { label: "Medical Services", href: "/services", mega: true },
   { label: "Diabetes Care", href: "/services/diabetology" },
-  { label: "Doctors", href: "/doctors" },
-  { label: "Facilities", href: "/facilities" },
+  { label: "Our Doctors", href: "/doctors" },
+  { label: "Hospital Facilities", href: "/facilities" },
   {
     label: "Patients",
     href: "/patient-information",
     children: [
-      { label: "Patient Information", href: "/patient-information", desc: "Visits, admission, discharge, rights" },
-      { label: "Diagnostic Services", href: "/diagnostics", desc: "X-ray, USG, ECG, 2D Echo, TMT, lab" },
-      { label: "Insurance & Cashless", href: "/insurance", desc: "Documentation and billing guidance" },
-      { label: "Emergency & Critical Care", href: "/emergency", desc: "Warning signs and ICU information" },
+      { label: "Patient Information", href: "/patient-information" },
+      { label: "Diagnostic Services", href: "/diagnostics" },
+      { label: "Insurance and Cashless Facilities", href: "/insurance" },
+      { label: "Emergency and Critical Care", href: "/emergency" },
     ],
   },
-  { label: "Health Articles", href: "/blog" },
-  { label: "Contact", href: "/contact" },
+  { label: "Blog", href: "/blog" },
+  { label: "Contact Us", href: "/contact" },
 ] as const;
-
-export const MEDICAL_DISCLAIMER_SHORT =
-  "This information is for general education and does not replace consultation, diagnosis or treatment by a qualified healthcare professional. In an emergency, seek urgent medical help.";

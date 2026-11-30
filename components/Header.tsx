@@ -46,7 +46,7 @@ export function Header() {
           </span>
           <span className="flex items-center gap-5">
             <Link href="/emergency" className="flex items-center gap-1.5 font-semibold text-white hover:text-sky-200">
-              <Siren className="h-3.5 w-3.5 text-red-600" aria-hidden /> Emergency information
+              <Siren className="h-3.5 w-3.5 text-red-600" aria-hidden /> Emergency and Critical Care
             </Link>
             {SITE.phone && (
               <a href={`tel:${SITE.phone}`} className="flex items-center gap-1.5 hover:text-white">
@@ -131,7 +131,7 @@ export function Header() {
                             item.children.map((c) => (
                               <Link key={c.href} href={c.href} className="block rounded-xl p-3 hover:bg-mist">
                                 <span className="block text-sm font-bold text-ink">{c.label}</span>
-                                <span className="text-[13px]">{c.desc}</span>
+                                
                               </Link>
                             ))
                           )}
@@ -173,17 +173,17 @@ export function Header() {
             <nav aria-label="Mobile" className="mx-auto max-w-xl space-y-1">
               {[
                 { label: "Home", href: "/" },
-                { label: "About", href: "/about" },
-                { label: "All Departments", href: "/services" },
+                { label: "About Us", href: "/about" },
+                { label: "Medical Services", href: "/services" },
                 { label: "Diabetes Care", href: "/services/diabetology" },
-                { label: "Doctors", href: "/doctors" },
-                { label: "Facilities", href: "/facilities" },
+                { label: "Our Doctors", href: "/doctors" },
+                { label: "Hospital Facilities", href: "/facilities" },
                 { label: "Diagnostic Services", href: "/diagnostics" },
                 { label: "Patient Information", href: "/patient-information" },
-                { label: "Insurance & Cashless", href: "/insurance" },
-                { label: "Emergency & Critical Care", href: "/emergency" },
-                { label: "Health Articles", href: "/blog" },
-                { label: "Contact", href: "/contact" },
+                { label: "Insurance and Cashless Facilities", href: "/insurance" },
+                { label: "Emergency and Critical Care", href: "/emergency" },
+                { label: "Blog", href: "/blog" },
+                { label: "Contact Us", href: "/contact" },
               ].map((l, i) => (
                 <motion.div key={l.href} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.03 * i }}>
                   <Link
