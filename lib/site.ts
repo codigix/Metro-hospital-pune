@@ -44,6 +44,7 @@ export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encod
 )}`;
 
 export const NAV = [
+  { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Medical Services", href: "/services", mega: true },
   { label: "Diabetes Care", href: "/services/diabetology" },

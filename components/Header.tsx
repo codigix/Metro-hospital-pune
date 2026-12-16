@@ -75,7 +75,7 @@ export function Header() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`whitespace-nowrap rounded-full px-3 py-2 text-[14px] font-semibold transition-colors ${
+                    className={`whitespace-nowrap rounded-full px-2.5 py-2 text-[13.5px] 2xl:px-3 2xl:text-[14px] font-semibold transition-colors ${
                       active(item.href) ? "bg-mist text-blue-600" : "text-ink hover:bg-mist hover:text-blue-600"
                     } ${item.href === "/services/diabetology" ? "text-red-600" : ""}`}
                   >
@@ -95,7 +95,7 @@ export function Header() {
                     aria-expanded={menu === item.label}
                     onClick={() => setMenu(menu === item.label ? null : item.label)}
                     onFocus={() => setMenu(item.label)}
-                    className={`flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-2 text-[14px] font-semibold transition-colors ${
+                    className={`flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-2 text-[13.5px] 2xl:px-3 2xl:text-[14px] font-semibold transition-colors ${
                       menu === item.label ? "bg-mist text-blue-600" : "text-ink hover:bg-mist hover:text-blue-600"
                     }`}
                   >

@@ -2,6 +2,7 @@ import { ArrowRight, CalendarCheck, Droplets, Footprints, Activity, ScanLine, He
 import Image from "next/image";
 import Link from "next/link";
 import { DeptCard } from "@/components/Cards";
+import { DiabetesBanner } from "@/components/DiabetesBanner";
 import { Faq } from "@/components/Faq";
 import { HeroVisual } from "@/components/HeroVisual";
 import { faqLd, JsonLd } from "@/components/JsonLd";
@@ -22,6 +23,8 @@ export default function Home() {
   return (
     <>
       <JsonLd data={faqLd(HOME.faq)} />
+
+      <DiabetesBanner />
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-white">
