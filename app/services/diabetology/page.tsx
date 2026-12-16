@@ -1,5 +1,5 @@
 import {
-  Activity, ArrowRight, Baby, Bean, Droplets, Dumbbell, Eye, Footprints, HeartPulse, ListChecks, MapPin, Salad, Smile, Syringe, TestTube2, Users2, Zap, AlertTriangle, CalendarCheck, ClipboardList, Info,
+  Activity, ArrowRight, Baby, Bean, Droplets, Dumbbell, Eye, Footprints, HeartPulse, ListChecks, MapPin, Salad, Smile, Syringe, TestTube2, Users2, Zap, AlertTriangle, CalendarCheck, ClipboardList,
 } from "lucide-react";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
@@ -10,7 +10,7 @@ import { PageHero } from "@/components/PageHero";
 import { ARTICLES, D, DIABETES_FAQ } from "@/lib/diabetes";
 import { IMG } from "@/lib/images";
 import { meta } from "@/lib/meta";
-import { fullAddress, SITE } from "@/lib/site";
+import { SITE } from "@/lib/site";
 
 export const metadata = meta(
   "Diabetologist in Pimpri Chinchwad | Diabetes Care at Metro Hospital",
@@ -21,7 +21,7 @@ export const metadata = meta(
 const toc = [
   ["types", "Understanding the different types of diabetes"], ["symptoms", "Symptoms"], ["when", "When to consult"], ["diagnosis", "How diabetes is diagnosed"],
   ["monitoring", "Monitoring"], ["management", "Medical management"], ["complications", "Complications and screening"], ["pregnancy", "Pregnancy and older adults"],
-  ["bring", "What to bring"], ["listed", "Services listed by the hospital"], ["local", "Local diabetes search information"], ["faq", "Diabetes FAQs"], ["articles", "Health education"],
+  ["bring", "What to bring"], ["local", "Local diabetes search information"], ["faq", "Diabetes FAQs"], ["articles", "Health education"],
 ];
 
 const typeCards = [
@@ -140,10 +140,6 @@ export default function Diabetology() {
             <Reveal className="card p-8"><ClipboardList className="h-7 w-7 text-red-600" aria-hidden /><h2 className="mt-3 text-2xl">{D.bring.h}</h2><PassageBody x={D.bring} className="mt-4 grid gap-x-8 sm:grid-cols-2" /></Reveal>
           </section>
 
-          <section id="listed">
-            <Reveal className="rounded-3xl border border-line bg-cloud p-8"><Info className="h-7 w-7 text-blue-600" aria-hidden /><h2 className="mt-3 text-2xl">{D.listed.h}</h2><PassageBody x={D.listed} className="mt-3" /></Reveal>
-          </section>
-
           <section id="local">
             <Reveal className="rounded-3xl border border-line bg-white p-8"><MapPin className="h-7 w-7 text-red-600" aria-hidden /><h2 className="mt-3 text-2xl">{D.local.h}</h2><PassageBody x={D.local} className="mt-3" /></Reveal>
           </section>
@@ -161,13 +157,6 @@ export default function Diabetology() {
               ))}
             </Stagger>
           </section>
-
-          <Reveal className="rounded-3xl bg-navy-900 p-8 text-white sm:p-10">
-            <h2 className="text-2xl !text-white">{D.closing.h}</h2>
-            <p className="mt-3 leading-relaxed text-sky-100">{D.closing.p![0]}</p>
-            <p className="mt-4 text-sm text-sky-200">{fullAddress}</p>
-            <Link href="/contact" className="btn btn-primary mt-6">Contact Us</Link>
-          </Reveal>
         </div>
       </div>
     </>

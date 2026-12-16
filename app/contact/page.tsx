@@ -24,7 +24,6 @@ export default function Contact() {
           <div className="card p-7">
             <h2 className="flex items-center gap-2 text-2xl"><MapPin className="h-6 w-6 text-red-600" aria-hidden />{CONTACT.addressH}</h2>
             <p className="mt-3 leading-relaxed">{CONTACT.address}</p>
-            <p className="mt-3 leading-relaxed">{CONTACT.address2}</p>
           </div>
           <h2 className="mt-10 text-2xl">{CONTACT.infoH}</h2>
           <ul className="mt-4 space-y-3">

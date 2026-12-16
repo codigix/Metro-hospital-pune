@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarCheck, Droplets, Footprints, Activity, ScanLine, HeartPulse, Waves, TestTube2 } from "lucide-react";
+import { ArrowRight, CalendarCheck, Droplets, Footprints, Activity, ScanLine, HeartPulse, Waves } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { DeptCard } from "@/components/Cards";
@@ -33,7 +33,6 @@ export default function Home() {
           <div>
             <Reveal delay={0.05}><h1 className="text-[2.4rem] leading-[1.06] sm:text-5xl lg:text-[3.4rem]">{HOME.h1}</h1></Reveal>
             <Reveal delay={0.12}><p className="mt-6 max-w-xl text-lg leading-relaxed">{HOME.hero[0]}</p></Reveal>
-            <Reveal delay={0.18}><p className="mt-4 max-w-xl leading-relaxed">{HOME.hero[1]}</p></Reveal>
             <Reveal delay={0.24} className="mt-8 flex flex-wrap gap-3">
               <Link href="/services" className="btn btn-primary">Explore Medical Departments</Link>
               <Link href="/doctors" className="btn btn-blue">View Our Doctors</Link>
@@ -115,7 +114,7 @@ export default function Home() {
           <h2 className="text-3xl sm:text-4xl">{HOME.diagnosticH}</h2>
           <p className="mt-4 leading-relaxed">{HOME.diagnostic}</p>
           <Stagger className="mt-6 grid grid-cols-2 gap-3" gap={0.05}>
-            {[[ScanLine, "X-ray"], [Waves, "Sonography / ultrasonography"], [Activity, "ECG"], [HeartPulse, "2D Echo"], [Footprints, "Treadmill Test (TMT)"], [TestTube2, "Pathology and blood investigations"]].map(([I, l]) => {
+            {[[ScanLine, "X-ray"], [Waves, "Sonography / ultrasonography"], [Activity, "ECG"], [HeartPulse, "2D Echo"], [Footprints, "Treadmill Test (TMT)"]].map(([I, l]) => {
               const Icon = I as typeof Activity;
               return <Item key={l as string}><div className="flex items-center gap-3 rounded-xl border border-line p-4 font-bold text-ink"><Icon className="h-5 w-5 shrink-0 text-red-600" aria-hidden />{l as string}</div></Item>;
             })}
@@ -136,7 +135,6 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.1}>
             <h2 className="text-3xl !text-white sm:text-4xl">{HOME.patientH}</h2>
-            <p className="mt-4 leading-relaxed text-sky-100">{HOME.patient}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/patient-information" className="btn btn-light">Patient Information</Link>
               <Link href="/insurance" className="btn btn-primary">Insurance and Cashless Facilities</Link>

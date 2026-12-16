@@ -13,7 +13,7 @@ export const D: Record<string, Passage> = {
   type2: { h: "Type 2 diabetes", p: ["Type 2 diabetes is commonly associated with insulin resistance and a gradual reduction in the body's ability to produce enough insulin. Risk factors can include family history, age, excess body weight, physical inactivity, previous gestational diabetes and certain metabolic conditions. However, it can also occur in people without these recognised risk factors. Some people have no obvious symptoms, which is why testing may be advised based on individual risk and clinical guidance."] },
   gestational: { h: "Gestational diabetes", p: ["Gestational diabetes is high blood glucose first recognised during pregnancy. It requires appropriate antenatal assessment and follow-up. Management may include nutrition guidance, physical activity where suitable, blood glucose monitoring and medication when recommended by the treating team. Follow-up after delivery is important because a history of gestational diabetes is associated with a higher future risk of Type 2 diabetes."] },
   prediabetes: { h: "Prediabetes", p: ["Prediabetes refers to blood glucose levels that are above the normal range but below the diagnostic threshold for diabetes. It may indicate an increased risk of developing Type 2 diabetes and cardiovascular disease. A clinician can explain the test results and discuss appropriate lifestyle measures and follow-up."] },
-  children: { h: "Diabetes in children and adolescents", p: ["Diabetes in children requires age-appropriate evaluation, treatment planning, education and family involvement. Type 1 diabetes is an important cause, although Type 2 diabetes can also occur in young people. The treatment plan should be guided by clinicians experienced in paediatric diabetes. The hospital's existing website mentions juvenile diabetes care; confirm whether this service is currently provided and which specialist is responsible."] },
+  children: { h: "Diabetes in children and adolescents", p: ["Diabetes in children requires age-appropriate evaluation, treatment planning, education and family involvement. Type 1 diabetes is an important cause, although Type 2 diabetes can also occur in young people. The treatment plan should be guided by clinicians experienced in paediatric diabetes."] },
 
   symptoms: {
     h: "Symptoms that may require diabetes evaluation",
@@ -72,20 +72,12 @@ export const D: Record<string, Passage> = {
       "Details of allergies and other known medical conditions", "Questions about symptoms, medicines, diet, activity or monitoring",
     ],
   },
-  listed: {
-    h: "Diabetes services listed by the hospital – confirmation required",
-    p: ["The existing Metro Multi Speciality Hospital website refers to a Diabetic Care Unit and mentions juvenile diabetes, gestational diabetes, diabetic foot care and complicated diabetes management. It also references diabetic neuropathy and diabetic nephropathy. Before publishing, hospital management should confirm the exact services, responsible specialists, investigations, referral pathways, equipment and consultation arrangements."],
-  },
   local: {
     h: "Local diabetes search information",
     p: [
       "Metro Multi Speciality Hospital's stated location is Rahatani, Pimpri-Chinchwad. The page may naturally explain that people searching online for a diabetologist in Pimpri Chinchwad, a diabetes doctor in Pimpri Chinchwad, a diabetes specialist in PCMC or a diabetologist in Rahatani can check the hospital's verified address and consultation availability.",
       "People searching from Pimple Saudagar, Wakad, Kalewadi, Pimpri or Chinchwad should be given accurate directions and travel information. The hospital must not be described as physically located in those localities unless it has a verified branch there. Phrases such as 'near me' should not be used to imply proximity for every searcher.",
     ],
-  },
-  closing: {
-    h: "Diabetes page closing information",
-    p: ["For department availability, doctor consultation schedules and current services, contact Metro Multi Speciality Hospital using the verified contact details published on this website. This page is intended for general health education and does not provide individual diagnosis or treatment advice."],
   },
 };
 

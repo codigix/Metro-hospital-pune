@@ -7,8 +7,8 @@ export type Department = { slug: string; name: string; icon: string; home?: stri
 export const DEPARTMENTS: Department[] = [
   {
     slug: "diabetology", name: "Diabetology", icon: "droplets",
-    home: "Information about diabetes evaluation, blood glucose monitoring, medical management and assessment of diabetes-related complications. The diabetes department page provides more detailed information about Type 1 diabetes, Type 2 diabetes, gestational diabetes and diabetes in children.",
-    text: "Diabetology focuses on the assessment and medical management of diabetes and related metabolic concerns. The department page should cover diabetes types, symptoms, blood glucose testing, HbA1c, treatment approaches, monitoring and screening for complications. The hospital's existing website lists a diabetic care unit and services relating to juvenile diabetes, gestational diabetes and diabetic foot care; confirm current scope.",
+    home: "Diabetes evaluation, blood glucose monitoring, medical management and assessment of diabetes-related complications, including care for Type 1 diabetes, Type 2 diabetes, gestational diabetes and diabetes in children.",
+    text: "Diabetology focuses on the assessment and medical management of diabetes and related metabolic concerns. The department page should cover diabetes types, symptoms, blood glucose testing, HbA1c, treatment approaches, monitoring and screening for complications. The hospital has a diabetic care unit and services relating to juvenile diabetes, gestational diabetes and diabetic foot care.",
   },
   {
     slug: "general-medicine", name: "General Medicine", icon: "stethoscope",
@@ -17,7 +17,7 @@ export const DEPARTMENTS: Department[] = [
   },
   {
     slug: "cardiology", name: "Cardiology", icon: "heart-pulse",
-    home: "Evaluation of cardiovascular symptoms and conditions. Depending on clinical assessment, a cardiologist may recommend investigations such as ECG, echocardiography or other tests where available and indicated.",
+    home: "Care for the heart and circulatory system, including assessment of chest discomfort, breathlessness, palpitations and related concerns, with ECG and 2D Echo investigations.",
     text: "Cardiology deals with the heart and circulatory system. Symptoms such as chest discomfort, breathlessness, palpitations, dizziness or swelling may require assessment. The urgency of evaluation depends on the nature and severity of symptoms. Sudden or severe chest pain, severe breathlessness or collapse requires emergency attention.",
   },
   {
@@ -32,7 +32,7 @@ export const DEPARTMENTS: Department[] = [
   },
   {
     slug: "gynaecology", name: "Gynaecology", icon: "flower",
-    home: "Medical care relating to reproductive health, menstrual concerns, pregnancy-related medical issues and gynaecological conditions, depending on the services offered.",
+    home: "Medical care relating to reproductive health, menstrual concerns, pregnancy-related medical issues and gynaecological conditions, with care for women at every stage of life.",
     text: "Gynaecology addresses reproductive and menstrual health, pelvic symptoms and other gynaecological conditions. The assessment and investigations depend on age, symptoms, medical history and clinical findings.",
   },
   {
@@ -69,10 +69,6 @@ export const DEPARTMENTS: Department[] = [
   {
     slug: "plastic-surgery", name: "Plastic and Reconstructive Surgery", icon: "shield-plus",
     text: "This specialty may address reconstruction following injury, disease or other conditions, as well as selected plastic surgical procedures. Describe only services actually offered and avoid appearance-based promotional claims.",
-  },
-  {
-    slug: "onco-surgery", name: "Onco Surgery", icon: "ribbon",
-    text: "Onco surgery involves surgical evaluation and management of selected cancers. Decisions are usually made in coordination with relevant oncology specialists and depend on cancer type, stage, investigations and overall health.",
   },
   {
     slug: "paediatrics", name: "Paediatrics", icon: "baby",

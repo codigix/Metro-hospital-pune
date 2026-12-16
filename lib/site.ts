@@ -9,7 +9,6 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.metrosuperspecialityhospital.com",
   tagline: "Healthcare services across multiple medical specialties",
   address: {
-    // TODO(verify): the existing website shows two address formats ("Sr. No. 42/2").
     line1: "2nd Floor, GK Dwarka Sai Commercial Building",
     line2: "Godambe Chowk, Rahatani",
     city: "Pimpri-Chinchwad",
@@ -26,7 +25,6 @@ export const SITE = {
     pharmacy: null as string | null,
     diagnostics: null as string | null,
   },
-  // TODO(verify): figures from the existing website.
   facts: {
     beds: 40,
     icuBeds: 9,

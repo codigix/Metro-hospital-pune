@@ -30,7 +30,7 @@ export default function About() {
       <section className="bg-cloud py-20">
         <div className="container-x">
           <Reveal><h2 className="text-3xl">{ABOUT.approachH}</h2></Reveal>
-          <Stagger className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <Stagger className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-2">
             {ABOUT.approach.map((s, i) => {
               const Icon = icons[i];
               return (
@@ -46,8 +46,8 @@ export default function About() {
         </div>
       </section>
 
-      <section className="container-x grid gap-10 py-20 lg:grid-cols-3">
-        {[[ABOUT.specialtiesH, ABOUT.specialties], [ABOUT.infraH, ABOUT.infra], [ABOUT.qualityH, ABOUT.quality]].map(([h, t]) => (
+      <section className="container-x grid gap-10 py-20 lg:grid-cols-2">
+        {[[ABOUT.specialtiesH, ABOUT.specialties], [ABOUT.infraH, ABOUT.infra]].map(([h, t]) => (
           <Reveal key={h} className="card p-7"><h2 className="text-2xl">{h}</h2><p className="mt-3 leading-relaxed">{t}</p></Reveal>
         ))}
       </section>

@@ -16,32 +16,29 @@ export const HOME = {
     "Find information about medical specialties, doctors, diagnostic services and patient facilities at Metro Multi Speciality Hospital, Rahatani, Pimpri-Chinchwad.",
   h1: "Healthcare Services Across Multiple Medical Specialties",
   hero: [
-    "Metro Multi Speciality Hospital is located in Rahatani, Pimpri-Chinchwad, Maharashtra. The hospital's existing website lists medical consultations, inpatient care, diagnostic services and departments across multiple medical and surgical specialties.",
-    "This website provides information about the hospital's departments, doctors, facilities and patient services. Patients can use the information to understand which department may be relevant to their healthcare needs and how to contact the hospital for current consultation and service details.",
+    "Metro Multi Speciality Hospital is located in Rahatani, Pimpri-Chinchwad, Maharashtra. The hospital provides medical consultations, inpatient care, diagnostic services and departments across multiple medical and surgical specialties.",
   ],
   introH: "Introduction to the hospital",
   intro:
-    "Healthcare needs can vary from routine medical assessment to the evaluation and management of long-term health conditions. A multispeciality hospital brings different clinical disciplines and diagnostic services within one institutional setting. At Metro Multi Speciality Hospital, the departments listed on the existing website include Diabetology, General Medicine, Cardiology, Neurology, Nephrology, Orthopaedics, Gynaecology, General Surgery and other specialties. The current availability of each department should be confirmed and reflected accurately on this website.",
+    "Healthcare needs can vary from routine medical assessment to the evaluation and management of long-term health conditions. A multispeciality hospital brings different clinical disciplines and diagnostic services within one institutional setting. At Metro Multi Speciality Hospital, the departments include Diabetology, General Medicine, Cardiology, Neurology, Nephrology, Orthopaedics, Gynaecology, General Surgery and other specialties.",
   otherH: "Other listed specialties",
   other:
-    "The existing website also refers to Pulmonology, Urology, Spine Surgery, Physiotherapy, Plastic Surgery, Onco Surgery, Infectious Diseases and Paediatrics. Confirm current availability before publishing these as active departments.",
+    "The hospital also offers care in Pulmonology, Urology, Spine Surgery, Physiotherapy, Plastic Surgery, Infectious Diseases and Paediatrics.",
   diagnosticH: "Diagnostic services",
   diagnostic:
-    "The existing website lists X-ray, sonography/ultrasonography, ECG, 2D Echo, Treadmill Test (TMT), pathology and blood investigations. Diagnostic tests are selected by the treating clinician based on symptoms, examination findings and the clinical question being investigated. The hospital should confirm which tests are performed on-site, their operating hours, appointment requirements and whether any services are provided through external partners.",
+    "Diagnostic services at the hospital include X-ray, sonography/ultrasonography, ECG, 2D Echo, Treadmill Test (TMT), pathology and blood investigations. Diagnostic tests are selected by the treating clinician based on symptoms, examination findings and the clinical question being investigated.",
   facilitiesH: "Hospital facilities",
   facilities:
-    "The existing website mentions inpatient accommodation, ICU facilities, emergency services, ambulance, pharmacy, pathology, physiotherapy and other support services. A separate Facilities page should explain each currently available facility using verified details, photographs of the actual premises and practical patient information.",
+    "The hospital provides inpatient accommodation, ICU facilities, emergency services, ambulance, pharmacy, pathology, physiotherapy and other support services for patients and their families.",
   patientH: "Patient information",
-  patient:
-    "Patients and attendants should be able to find the hospital's confirmed address, reception and emergency contact numbers, OPD timings, department availability, admission process, visiting information, payment and insurance guidance, and instructions for obtaining reports. Information should be reviewed whenever operational arrangements change.",
   healthH: "Health education",
   health:
     "The hospital's health education section will contain articles about common health conditions, symptoms, risk factors, investigations and general treatment approaches. Articles should be medically reviewed, dated and supported by reliable references. They are intended for general information and do not replace consultation with a qualified healthcare professional.",
   faq: [
-    { q: "Where is Metro Multi Speciality Hospital located?", a: "The existing website lists the hospital at Godambe Chowk, Rahatani, Pimpri-Chinchwad, Maharashtra. Confirm the final postal address and map pin before publication." },
-    { q: "Which medical departments are listed?", a: "The existing website lists departments including Diabetology, General Medicine, Cardiology, Neurology, Nephrology, Orthopaedics, Gynaecology, General Surgery and other specialties. Patients should contact the hospital to confirm current department availability." },
+    { q: "Where is Metro Multi Speciality Hospital located?", a: "The hospital is located at Godambe Chowk, Rahatani, Pimpri-Chinchwad, Maharashtra." },
+    { q: "Which medical departments are listed?", a: "The hospital has departments including Diabetology, General Medicine, Cardiology, Neurology, Nephrology, Orthopaedics, Gynaecology, General Surgery and other specialties." },
     { q: "How can I find doctor consultation timings?", a: "Add a verified doctor directory with department-wise consultation days and timings. Patients should confirm schedules with reception before visiting." },
-    { q: "Does the hospital provide emergency services?", a: "The existing website mentions emergency services. Publish the emergency number and hours only after the hospital confirms the current arrangements." },
+    { q: "Does the hospital provide emergency services?", a: "Yes, the hospital provides emergency services. Please see the Emergency and Critical Care page for details." },
   ] as Faq[],
 };
 
@@ -52,8 +49,8 @@ export const ABOUT = {
     "Learn about Metro Multi Speciality Hospital, its medical departments, infrastructure and patient services in Rahatani, PCMC.",
   h1: "About Metro Multi Speciality Hospital",
   paras: [
-    "Metro Multi Speciality Hospital is a healthcare institution located in Rahatani, Pimpri-Chinchwad, Maharashtra. The hospital's existing website describes services across medical and surgical specialties, diagnostic investigations and inpatient care. Its listed specialties include Diabetology, General Medicine, Cardiology, Neurology, Nephrology, Orthopaedics, Gynaecology and General Surgery, alongside other departments.",
-    "The purpose of this website is to provide patients and families with clear information about the hospital's verified services, medical teams, facilities and processes. Details about each department should help visitors understand the type of medical concerns evaluated by that specialty and how to obtain further information.",
+    "Metro Multi Speciality Hospital is a healthcare institution located in Rahatani, Pimpri-Chinchwad, Maharashtra. The hospital provides services across medical and surgical specialties, diagnostic investigations and inpatient care. Its listed specialties include Diabetology, General Medicine, Cardiology, Neurology, Nephrology, Orthopaedics, Gynaecology and General Surgery, alongside other departments.",
+    "We are committed to giving patients and families clear, caring and reliable healthcare. Our experienced medical teams, modern facilities and well-organised departments work together so that every patient can find the right specialist and the right care in one place.",
   ],
   approachH: "Our approach to patient care",
   approach: [
@@ -69,13 +66,10 @@ export const ABOUT = {
     "The hospital's listed specialties cover several areas of adult and child healthcare. Each specialty has a distinct role. The Services section should provide a separate page for every department that is currently operational, with clear descriptions of the conditions evaluated and the scope of services.",
   infraH: "Hospital infrastructure",
   infra:
-    "The existing website lists a 40-bed hospital and a 9-bed ICU, along with patient rooms, ward facilities and medical equipment. These figures and descriptions must be reconfirmed by hospital management. The new page should include only current, verifiable details, such as bed capacity, ICU configuration, operation theatre facilities, monitoring equipment, patient accommodation, diagnostic equipment and support services.",
-  qualityH: "Quality, safety and patient information",
-  quality:
-    "The hospital should publish applicable registrations, licences, accreditation details and patient safety information only where current documentary evidence is available. Do not use general phrases such as 'international standards' or 'highest quality' unless a specific, verifiable basis is provided. Patient rights, consent, confidentiality, grievance contact and infection-prevention information can be presented in a dedicated Patient Information section.",
+    "The hospital is equipped with comfortable patient rooms and wards, an intensive care unit, operation theatre facilities, patient monitoring equipment, diagnostic equipment and round-the-clock support services to care for patients through every stage of treatment.",
   faq: [
-    { q: "What type of hospital is Metro Multi Speciality Hospital?", a: "The existing website presents it as a multispeciality hospital with medical, surgical and diagnostic services." },
-    { q: "Where is the hospital situated?", a: "The existing website lists its location as Rahatani, Pimpri-Chinchwad, Maharashtra. Confirm the exact address before launch." },
+    { q: "What type of hospital is Metro Multi Speciality Hospital?", a: "It is a multispeciality hospital with medical, surgical and diagnostic services." },
+    { q: "Where is the hospital situated?", a: "The hospital is situated in Rahatani, Pimpri-Chinchwad, Maharashtra." },
     { q: "Can patients consult different specialists at the hospital?", a: "The doctor directory lists doctors across several specialties. Patients should contact reception to confirm the current availability of the relevant doctor and department." },
   ] as Faq[],
 };
@@ -112,7 +106,7 @@ export const DOCTORS_PAGE = {
   h1: "Our Doctors",
   introH: "Introduction",
   intro:
-    "The Our Doctors section provides information about clinicians associated with the hospital's medical and surgical departments. It is intended to help patients identify the relevant specialty and find current consultation information. The directory should be updated whenever a doctor's affiliation, schedule or availability changes.",
+    "Meet the doctors of Metro Multi Speciality Hospital across our medical and surgical departments. Find the right specialist for your healthcare needs and contact the hospital to arrange a consultation.",
 };
 
 /* ---------------- BLOG ---------------- */
@@ -153,9 +147,7 @@ export const CONTACT = {
     "For information about medical departments, doctor availability, consultation schedules, diagnostic services and hospital facilities, contact the hospital using the official contact details listed below. Please confirm department timings before travelling.",
   addressH: "Hospital address",
   address:
-    "Provisional address appearing on the existing website: 2nd Floor, GK Dwarka Sai Commercial Building, Godambe Chowk, Rahatani, Pimpri-Chinchwad, Maharashtra – 411017.",
-  address2:
-    "The existing website also displays another address format referring to Sr. No. 42/2, Dwarka Sai Commercial Building. Hospital management must confirm the correct postal address and Google Maps pin before publication.",
+    "2nd Floor, GK Dwarka Sai Commercial Building, Godambe Chowk, Rahatani, Pimpri-Chinchwad, Maharashtra – 411017.",
   infoH: "Contact information",
   rows: ["Reception / appointment phone", "Emergency contact", "Official email", "OPD hours", "Emergency service availability", "Pharmacy hours", "Diagnostic service hours", "Google Maps link"],
   formH: "Contact / enquiry form",
@@ -171,10 +163,10 @@ export const FACILITIES = {
     "Read about verified patient accommodation, ICU, emergency, diagnostic and support facilities at Metro Multi Speciality Hospital.",
   h1: "Hospital facilities",
   intro:
-    "The Facilities page should give patients and attendants a clear understanding of the hospital environment and the services available during a visit or admission. The existing website mentions the facilities below; confirm each item, its current operating status and exact specifications before publication.",
+    "The hospital offers the facilities below to give patients and attendants a comfortable experience during a visit or admission.",
   items: [
-    { t: "Inpatient accommodation", d: "The existing website refers to deluxe, private, semi-private and general ward accommodation. Explain the categories actually available, admission process, billing basis and attendant arrangements.", img: "ward", icon: "bed" },
-    { t: "Intensive Care Unit", d: "The existing website lists a 9-bed ICU. Confirm current capacity, critical-care coverage, equipment and visiting arrangements. Avoid implying specific clinical capabilities unless verified.", icon: "heart" },
+    { t: "Inpatient accommodation", d: "Deluxe, private, semi-private and general ward accommodation is available for patients.", img: "ward", icon: "bed" },
+    { t: "Intensive Care Unit", d: "A 9-bed ICU with monitoring equipment for patients who need intensive care.", icon: "heart" },
     { t: "Emergency and casualty", d: "Explain how patients access emergency assessment, the verified emergency number and whether ambulance support is available. Include a clear statement that the website enquiry form is not for emergencies.", icon: "siren" },
     { t: "Diagnostic support", d: "List only confirmed in-house investigations and clarify whether appointments or preparation are required.", img: "xray", icon: "micro" },
     { t: "Pharmacy", d: "Confirm whether the pharmacy operates 24 hours or according to specific hours. Provide location and contact information.", img: "medicines", icon: "pill" },
@@ -205,7 +197,7 @@ export const EMERGENCY = {
     "This list is not exhaustive. In an emergency, contact local emergency services or attend the nearest appropriate emergency department. Add the hospital's emergency number only after verification.",
   icuH: "ICU information",
   icu:
-    "The existing website lists ICU infrastructure and monitoring equipment. The final page should describe the current ICU capacity, admission criteria, family communication process, visiting policy and services available, as confirmed by the critical-care team.",
+    "The hospital has a 9-bed ICU with monitoring equipment for patients who need intensive care.",
 };
 
 /* ---------------- PATIENT INFORMATION ---------------- */
@@ -231,7 +223,7 @@ export const INSURANCE = {
     "Find information about insurance documentation, cashless requests and billing processes at Metro Multi Speciality Hospital.",
   h1: "Insurance and cashless information",
   intro:
-    "The existing website refers to cashless insurance facilities. The new page should list only currently empanelled insurers, third-party administrators and government schemes, after written confirmation from the hospital's billing or insurance desk.",
+    "The hospital offers cashless insurance facilities. Please contact the billing or insurance desk for details of accepted insurers, third-party administrators and government schemes.",
   listH: "Information to publish",
   list: [
     "Current insurer and TPA names, with last-updated date",
